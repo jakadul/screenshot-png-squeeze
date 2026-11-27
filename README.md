@@ -34,8 +34,8 @@ deterministically, inside one 60-second budget for a set of eight.
 4. **Safety.** The stream is inflated back and compared before it is kept, and any failure falls back to zlib, so
    every instance is answered.
 
-On the kit's practice set this scores 784,491, against 420,399 for the house baseline (fixed-paeth). It takes about
-28 s on one core under Node 22.
+On the kit's practice set this scores 783,872, against 420,399 for the house baseline (fixed-paeth). It takes about
+22 s on one core under Node 22.
 
 ## Run it
 

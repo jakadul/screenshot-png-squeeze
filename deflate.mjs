@@ -438,7 +438,7 @@ function optimizeBlocks(data, m, bounds, seedsOf, iterations, patience, probe) {
  * split points weighed), iterations, patience, literalSeed and probe (each block's rounds: optimizeRange), log (a
  * function told what each stage reached).
  */
-export function deflateRaw(data, { depth = 512, span = 16, warmup = 1, splits = 1, cands = 64, iterations = 6, patience = 2, literalSeed = 32, probe = 2, log = null } = {}) {
+export function deflateRaw(data, { depth = 512, span = 16, warmup = 1, splits = 1, cands = 64, iterations = 4, patience = 2, literalSeed = 32, probe = 2, log = null } = {}) {
   const lap = (what) => {
     if (log !== null) log(what);
   };
